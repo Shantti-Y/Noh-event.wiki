@@ -23,9 +23,9 @@
 * [大江能楽堂](http://www.asahi-net.or.jp/~tn4m-ooe/)
     - 大江定期能
 
-- [山本能楽堂](http://www.noh-theater.com/)
- - 初心者のための上方伝統芸能ナイト
- - 能×現代演劇 work#03 「韋駄天」
+* [山本能楽堂](http://www.noh-theater.com/)
+    - 初心者のための上方伝統芸能ナイト
+    - 能×現代演劇 work#03 「韋駄天」
 
-- [大阪能楽会館](http://nougaku.wixsite.com/nougaku)
- - 大西松楓社定期能
+* [大阪能楽会館](http://nougaku.wixsite.com/nougaku)
+    - 大西松楓社定期能
