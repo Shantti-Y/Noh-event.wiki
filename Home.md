@@ -19,19 +19,23 @@
         - 平成二十九年 林定期能(第五回)
 
 * [京都観世会館](http://www.kyoto-kanze.jp/)
-    + 8月公開分(公式サイトの公演案内更新に伴い消滅)
+    + 8月公開分(公式サイトの公演案内更新に伴いリンク先消滅)
         - 茂山良暢改め 五世 茂山忠三郎襲名披露公演
         - 能楽チャリティ公演(第1部)
         - 能楽チャリティ公演(第2部)
         - 京都観世会8月例会
-    - 浦田定期能
+    + [9月公開分](http://www.kyoto-kanze.jp/performanceguide/index.html)
+        - 浦田定期能
 
 * [大江能楽堂](http://www.asahi-net.or.jp/~tn4m-ooe/)
-    - 大江定期能
+    + [9月公開分](http://www.asahi-net.or.jp/~tn4m-ooe/yotei.html)
+        - 大江定期能
 
 * [山本能楽堂](http://www.noh-theater.com/)
-    - 初心者のための上方伝統芸能ナイト
-    - 能×現代演劇 work#03 「韋駄天」
+    + 8月公開分(公式サイトの公演案内更新に伴いリンク先消滅)
+        - 初心者のための上方伝統芸能ナイト
+        - 能×現代演劇 work#03 「韋駄天」
 
 * [大阪能楽会館](http://nougaku.wixsite.com/nougaku)
-    - 大西松楓社定期能
+    + [8月公開分](http://nougaku.wixsite.com/nougaku/recordings)
+        - 大西松楓社定期能
