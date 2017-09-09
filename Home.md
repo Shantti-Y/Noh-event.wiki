@@ -6,10 +6,10 @@
         - 第15回大文字送り火能　～蝋燭能～(8月16日)
     + [9月公開分](http://www.kongou-net.com/schedule/index.html)
         - 第十八回　宇高青蘭能之会(9月10日)
-        - 金剛定期能(9月)(9月24日)
+        - 金剛定期能(9月24日)
     + [10月公開分](http://www.kongou-net.com/schedule/index.html)
         - 種田後援会能(10月8日)
-        - 金剛定期能(10月) (10月22日)
+        - 金剛定期能(10月22日)
 
 * [河村能舞台](http://www.omosiro-noh-taiken.kyoto.jp/)
     + [9月公開分](http://www.omosiro-noh-taiken.kyoto.jp/schedule/)
