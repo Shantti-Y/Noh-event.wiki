@@ -2,7 +2,6 @@
 
 * [金剛能楽堂](http://www.kongou-net.com/)
     + [8月公開分](http://www.kongou-net.com/schedule/index17_78.html)
-        - 京都・パリ友情盟約締結60周年記念 プレ事業 アンスティチュ・フランセ関西創立90周年記念(8月13日)
         - 第15回大文字送り火能　～蝋燭能～(8月16日)
     + [9月公開分](http://www.kongou-net.com/schedule/index.html)
         - 第十八回　宇高青蘭能之会(9月10日)
@@ -10,6 +9,7 @@
     + [10月公開分](http://www.kongou-net.com/schedule/index.html)
         - 種田後援会能(10月8日)
         - 金剛定期能(10月22日)
+        - 京都・パリ友情盟約締結60周年記念 プレ事業 アンスティチュ・フランセ関西創立90周年記念(10月29日)
 
 * [河村能舞台](http://www.omosiro-noh-taiken.kyoto.jp/)
     + [9月公開分](http://www.omosiro-noh-taiken.kyoto.jp/schedule/)
